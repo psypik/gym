@@ -20,8 +20,8 @@
 	* Triceps : Covered by compound & 1 extra
 
 **Implementation**
-Start with 30min per session, then work up to eventually 50min per session. 
-Lifting sessions you can aim for between as little as 15 minutes to 1 hour. You can skip the last one or two exercises if you want to, but you should be doing at least one compind
+ * Start with 30min per session, then work up to eventually 50min per session.
+ * Lifting sessions you can aim for between as little as 15 minutes to 1 hour. You can skip the last one or two exercises if you want to, but you should be doing at least one compind
 
 **Schedule**
 - Day 1, Monday, Cardio & Upper
