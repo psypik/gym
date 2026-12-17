@@ -1,12 +1,16 @@
 
 ## Design
 
-**Goals**
+### Goals
+
 - Cardio, Fat Loss
 - Cardio, Aerobic Capacity
 - Muscle, General Strength & Size
 
-**Requirements**
+
+### Requirements
+
+Programming
 * Cardio : 150-180minutes of Zone 2 Per Week
 	* Zone 2 is 60-70% max Heart Rate (fat loss?)
 	* Zone 3 is 70-75% max Heart Rate (aerobic?)
@@ -19,11 +23,13 @@
 	* Biceps : Covered by compound & 1 extra
 	* Triceps : Covered by compound & 1 extra
 
-**Implementation**
+Getting Started
  * Start with 30min per session, then work up to eventually 50min per session.
  * Lifting sessions you can aim for between as little as 15 minutes to 1 hour. You can skip the last one or two exercises if you want to, but you should be doing at least one compind
 
-**Schedule**
+### Schedule
+
+Split
 - Day 1, Monday, Cardio & Upper
 - Day 2, Tuesday, Cardio & Lower
 - Wednesday, Rest
@@ -35,12 +41,12 @@
 
 ### Day 1, Cardio & Upper
 
-**Cardio, Zone 2**
-Incline Walk, 126 BPM, 30min
+**Cardio, Zone 2** : Incline Walk (126 BPM, 30-50min)
+
 Heart Rate
-Aim for 126 BPM (69%)
-No Less than 115 BPM (63%)
-No More than 135 BPM (74%)
+ * Aim for 126 BPM (69%)
+ * No Less than 115 BPM (63%)
+ * No More than 135 BPM (74%)
 
 **Upper Body Exercises**
 1. Compound Chest : Incline Bench Press, 3x10
@@ -52,8 +58,7 @@ No More than 135 BPM (74%)
 
 ### Day 2, Cardio & Lower
 
-**Cardio, Zone 2**
-Incline Walk, 126 BPM, 30min
+**Cardio, Zone 2** : Incline Walk (126 BPM, 30-50min)
 
 **Lower Body Exercises**
 1. Compound Legs 1 : Leg Press, 3x10
@@ -63,8 +68,7 @@ Incline Walk, 126 BPM, 30min
 
 ### Day 3, Cardio & Core
 
-**Cardio, Zone 2**
-Incline Walk, 126 BPM, 30min
+**Cardio, Zone 2** : Incline Walk (126 BPM, 30-50min)
 
 **Core Exercises**
 1. Core 1 : Planks
